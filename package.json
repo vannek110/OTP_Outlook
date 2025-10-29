@@ -1,0 +1,28 @@
+{
+  "name": "outlook-otp-tool",
+  "version": "1.0.0",
+  "description": "Tool tự động đăng nhập Outlook và lấy OTP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "stealth": "node stealth-otp.js"
+  },
+  "keywords": [
+    "outlook",
+    "otp",
+    "selenium",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "chrome": "^0.1.0",
+    "chromedriver": "^141.0.4",
+    "dotenv": "^17.2.3",
+    "selenium-webdriver": "^4.38.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
